@@ -1,0 +1,10 @@
+{
+  // Never open the Debug Console
+  "debug.internalConsoleOptions": "neverOpen",
+
+  // Keep Terminal focus for cin/cout interaction
+  "terminal.integrated.focusAfterRun": true,
+
+  // Optional cleanup
+  "debug.console.closeOnEnd": true
+}
